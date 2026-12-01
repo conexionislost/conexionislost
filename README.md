@@ -14,13 +14,11 @@
 <p align="center">私について！
 
 <p align="center">
-Sol | Solar
+Lost
 <p align="left">
 ISTP, sx6w5 (sx8w9so4)
 <p align="right">
-they/them or any. Irl woman(She\he is alr tho)
-  <p align="center">
-  We have 1 possible diagnose — F21 
+Any. Irl woman(He>>she. But she/her is alr tho)
 </p>
 
 </td>
