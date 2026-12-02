@@ -47,13 +47,9 @@ Main: Minecraft smp (SSMP, HHSMP, UUSMP(lil bit), DreamSMP, DonutSMP). I also kn
 
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/0a/fb/7e/0afb7e16d61278e8d25d7ff3a0767c0e.gif" width="40%" />
-<img src="https://i.pinimg.com/originals/1e/5d/ec/1e5dec87180146cea1d6fe16a0981636.gif" width="40%" />
+<img src="https://i.pinimg.com/736x/79/27/09/7927091ec7349fcbbeaf6d939e3a1c21.jpg" width="40%" />
 
 ### ♫ FAV SONG
-
-<img src="https://i.pinimg.com/736x/0a/e2/4e/0ae24e68d01eb1796845e7ab25475ba5.jpg" width="110" />
-
 
 **Confessions of a Rotten Girl — SAWTONE**
 
