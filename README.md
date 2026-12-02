@@ -34,10 +34,6 @@ Sharpness · Keith Kogane · Jason Todd
 </div>
     
 <div align="center">
-<img src="https://i.pinimg.com/originals/67/42/44/674244c7ee0edee70b75f0b456d66361.gif" width="20%" />
-
-</div>
-<div align="center">
 <details>
 <summary> INTERESTS </summary>
 
@@ -48,6 +44,6 @@ Main: Minecraft smp (SSMP, HHSMP, UUSMP(lil bit), DreamSMP, DonutSMP). I also kn
 <div align="center">
 
 <img src="https://i.pinimg.com/736x/79/27/09/7927091ec7349fcbbeaf6d939e3a1c21.jpg" width="40%" />
-<img src="https://i.pinimg.com/originals/a6/57/1c/a6571c302904d384a02d9e2312a563d1.gif" width="100%" />
+<img src="https://i.pinimg.com/originals/67/42/44/674244c7ee0edee70b75f0b456d66361.gif" width="100%" />
 
 </div>
