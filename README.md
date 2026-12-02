@@ -33,7 +33,7 @@ Sharpness · Keith Kogane · Jason Todd
 </table>
     
 <div align="center">
-<img src="https://i.pinimg.com/originals/63/41/a2/6341a2c2d8731f6d44aec44a9ef31c37.gif" width="75%" />
+<img src="https://i.pinimg.com/originals/63/41/a2/6341a2c2d8731f6d44aec44a9ef31c37.gif" width="20%" />
 
 </div>
 
