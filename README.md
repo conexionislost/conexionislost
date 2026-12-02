@@ -37,14 +37,14 @@ Sharpness · Keith Kogane · Jason Todd
 <img src="https://i.pinimg.com/originals/67/42/44/674244c7ee0edee70b75f0b456d66361.gif" width="20%" />
 
 </div>
-
+<div align="center">
 <details>
-<summary>Interests</summary>
+<summary> INTERESTS </summary>
 
 Main: Minecraft smp (SSMP, HHSMP, UUSMP(lil bit), DreamSMP, DonutSMP). I also know a lot of books, games, and anime. 
 
 </details>
-
+</div>
 <div align="center">
 
 <img src="https://i.pinimg.com/736x/79/27/09/7927091ec7349fcbbeaf6d939e3a1c21.jpg" width="40%" />
