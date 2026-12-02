@@ -5,7 +5,7 @@
 <img src="https://i.pinimg.com/originals/56/54/f9/5654f9caaf54066d1f420fed4903aceb.gif" width="60%" />
 
 </div>
-
+<div align="center">
 <table>
 <tr>
 <td width="30%" align="center">
@@ -31,6 +31,7 @@ Sharpness · Keith Kogane · Jason Todd
 </td>
 </tr>
 </table>
+</div>
     
 <div align="center">
 <img src="https://i.pinimg.com/originals/63/41/a2/6341a2c2d8731f6d44aec44a9ef31c37.gif" width="20%" />
