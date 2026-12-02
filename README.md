@@ -43,7 +43,7 @@ Main: Minecraft smp (SSMP, HHSMP, UUSMP(lil bit), DreamSMP, DonutSMP). I also kn
 </div>
 <div align="center">
 
-<img src="https://i.pinimg.com/736x/a9/11/8c/a9118c701586ab222e83d3c85dbdd475.jpg" width="40%" />
+<img src="https://i.pinimg.com/736x/a4/1d/5d/a41d5d3c85cd169d52e14ab0713c365e.jpg" width="40%" />
 <img src="https://i.pinimg.com/originals/a3/ef/85/a3ef85411a6084b9d1cf26b7c5293b5e.gif" width="100%" height="50%" />
 
 </div>
