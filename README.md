@@ -57,6 +57,6 @@ Main: Minecraft smp (SSMP, HHSMP, UUSMP(lil bit), DreamSMP, DonutSMP). I also kn
 
 **Confessions of a Rotten Girl — SAWTONE**
 
-<img src="https://i.pinimg.com/originals/a6/57/1c/a6571c302904d384a02d9e2312a563d1.gif" width="65%" />
+<img src="https://i.pinimg.com/originals/a6/57/1c/a6571c302904d384a02d9e2312a563d1.gif" width="100%" />
 
 </div>
