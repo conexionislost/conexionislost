@@ -2,7 +2,7 @@
 
 <img src="https://i.pinimg.com/originals/6f/79/95/6f7995a551a48242da1234ce2d5455a2.gif" width="100%" />
 
-<img src="https://i.pinimg.com/736x/8e/10/0f/8e100f66e486773d15f91f4bd62a0736.jpg" width="60%" />
+<img src="https://i.pinimg.com/736x/8e/10/0f/8e100f66e486773d15f91f4bd62a0736.jpg" width="40%" />
 
 </div>
 <div align="center">
@@ -47,8 +47,8 @@ Main: Minecraft smp (SSMP, HHSMP, UUSMP(lil bit), DreamSMP, DonutSMP). I also kn
 
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/0a/fb/7e/0afb7e16d61278e8d25d7ff3a0767c0e.gif" width="45%" />
-<img src="https://i.pinimg.com/originals/1e/5d/ec/1e5dec87180146cea1d6fe16a0981636.gif" width="45%" />
+<img src="https://i.pinimg.com/originals/0a/fb/7e/0afb7e16d61278e8d25d7ff3a0767c0e.gif" width="40%" />
+<img src="https://i.pinimg.com/originals/1e/5d/ec/1e5dec87180146cea1d6fe16a0981636.gif" width="40%" />
 
 ### ♫ FAV SONG
 
