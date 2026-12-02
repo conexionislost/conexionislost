@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/09/6c/e6/096ce6773d3cd152bf89579fef0f1e31.gif" width="100%" />
+<img src="https://i.pinimg.com/originals/6f/79/95/6f7995a551a48242da1234ce2d5455a2.gif" width="100%" />
 
-<img src="https://i.pinimg.com/originals/56/54/f9/5654f9caaf54066d1f420fed4903aceb.gif" width="60%" />
+<img src="https://i.pinimg.com/736x/8e/10/0f/8e100f66e486773d15f91f4bd62a0736.jpg" width="60%" />
 
 </div>
 <div align="center">
