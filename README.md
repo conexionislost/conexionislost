@@ -52,7 +52,7 @@ Main: Minecraft smp (SSMP, HHSMP, UUSMP(lil bit), DreamSMP, DonutSMP). I also kn
 
 ### ♫ FAV SONG
 
-<img src="https://github.com/user-attachments/assets/59801f2e-4d3c-48d8-bfa3-eb56ff5a9b26" width="110" />
+<img src="https://i.pinimg.com/736x/0a/e2/4e/0ae24e68d01eb1796845e7ab25475ba5.jpg" width="110" />
 
 
 **Confessions of a Rotten Girl — SAWTONE**
