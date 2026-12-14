@@ -83,3 +83,7 @@ Main: Minecraft smps(Strenght smp, Heartless Horizon, Unstable Universe, Dream S
 <img src="https://i.pinimg.com/1200x/66/b5/1d/66b51d261d62299e29383da00b413c75.jpg" width="100%">
 
 </div>
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=22&duration=2500&pause=900&color=C52A40&center=true&vCenter=true&width=600&lines=They+only+love+you+if+you+follow;They+only+love+you+if+you+swallow;They+only+love+you+if+you+beg+or+borrow;They+only+love+you+when+you+act+so+hollow" />
+</div>
