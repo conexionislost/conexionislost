@@ -67,7 +67,7 @@ DNIUF>DNI>C*H>W2I>INT. Blocking freely. I don’t take the initiative. If you’
 <details>
 <summary>MUSIC</summary>
 
-KMFDM, Skillet, Evanescence, Mother Mother, Night Club, Thousand Foot Krutch, Twenty One Pilots, Marina(And The Diamonds), 5 Seconds of summer, Panic! At the Disco, Insane Clown Posse, Linkin Park, Mindless Self Indulgence, Cellar Darling, Grimes, Starset, LAZZY2WICE, Сербский Контрабас, Кровосток, KSB Music. And some pop music like Britney Spears, Taylor Swift, Katy Perry, Olivia Rodrigo and etc...
+KMFDM, Skillet, Evanescence, Mother Mother, Night Club, Thousand Foot Krutch, Twenty One Pilots, Marina(And The Diamonds), 5 Seconds of summer, Panic! At the Disco, Insane Clown Posse, Linkin Park, Mindless Self Indulgence, Cellar Darling, Grimes, Starset, Pierce The Veil, LAZZY2WICE, Сербский Контрабас, Кровосток, KSB Music. And some pop music like Britney Spears, Taylor Swift, Katy Perry, Olivia Rodrigo and etc...
 
 </details>
 
