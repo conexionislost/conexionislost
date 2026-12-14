@@ -74,7 +74,7 @@ KMFDM, Skillet, Evanescence, Mother Mother, Night Club, Thousand Foot Krutch, Tw
 <details>
 <summary>INTERESTS</summary>
 
-Main: Minecraft smps(Strenght smp, Heartless Horizon, Unstable Universe, Dream Smp), Games(Apex Legends, Pony Town, GI, HSR, WUWA(a lil bit), ZZZ, Twisted Wonderland, PJSK)Books(The Heaven Official Blessing, Grandmaster of Demonic Cultivation, AFTG, and some detectives)Comics(Marvel, DC, webtoon: Lumine(2017), Castle Swimmer, Lalin's Curse) Manga/Manhwa/Manhua(My profile on slash.lib -> https://v2.shlib.life/ru/user/11807071 Fav: Manhua - wo yao dang ge dan huaidan, Dont Say You Love Me, ; Manhwa - Passion, Omniescent Reader Viewpoint, iutjjip gildeuwon, juui pyeonghwa, keullaudeu, jangmiwa Syampein and many others...; Manga - A World Where Everything Definitely Becomes BL vs The Man Who Definitely Doesn't Want To Be in A BL, Fate: Stay Night and others...
+Main: Minecraft smps(Strenght smp, Heartless Horizon, Unstable Universe, Dream Smp), Games(Apex Legends, Pony Town, GI, HSR, WUWA(a lil bit), ZZZ, Twisted Wonderland, PJSK)Books(The Heaven Official Blessing, Grandmaster of Demonic Cultivation, AFTG, and some detectives)Comics(Marvel, DC, webtoon: Lumine(2017), Castle Swimmer, Lalin's Curse) Manga/Manhwa/Manhua(My profile on slash.lib -> https://v2.shlib.life/ru/user/11807071)Fav: Manhua - wo yao dang ge dan huaidan, Dont Say You Love Me, ; Manhwa - Passion, Omniescent Reader Viewpoint, iutjjip gildeuwon, juui pyeonghwa, keullaudeu, jangmiwa Syampein and many others...; Manga - A World Where Everything Definitely Becomes BL vs The Man Who Definitely Doesn't Want To Be in A BL, Fate: Stay Night and others...
 
 </details>
 
