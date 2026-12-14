@@ -1,49 +1,85 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/6f/79/95/6f7995a551a48242da1234ce2d5455a2.gif" width="100%" height="50%" />
+<img src="https://i.pinimg.com/1200x/66/b5/1d/66b51d261d62299e29383da00b413c75.jpg" width="100%">
 
-<img src="https://i.pinimg.com/736x/8e/10/0f/8e100f66e486773d15f91f4bd62a0736.jpg" width="40%" />
+<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=22&duration=2500&pause=900&color=C52A40&center=true&vCenter=true&width=600&lines=RAGE;MADNESS;OBSESSION" />
+
+<img src="https://i.pinimg.com/1200x/13/43/85/1343851f8466ed9cbf31516a6b19635b.jpg" width="75%">
 
 </div>
-<div align="center">
+
+---
+
 <table>
 <tr>
-<td width="30%" align="center">
-
-<img src="https://i.pinimg.com/736x/35/1d/df/351ddf237fdfe6b71c79889febee0817.jpg" width= "350" />
-
+<td width="42%">
+<img src="https://i.pinimg.com/1200x/7b/c4/67/7bc4674c17425860c0ba92146d048785.jpg" width="100%">
 </td>
-<td width="70%" align="center">
+<td width="58%">
 
-# Lost
+<img src="https://i.pinimg.com/1200x/81/33/19/81331946c818a457fd880716bbc61e7b.jpg" width="100%">
 
-`he/him > she/her.` · `ISTP - sx6w5(sx8w9so4).`
+**NAME:** LOST | MADNESS
+  <div align="right">
+    
+**ISTP**-SX6(SX8SO4)-GABEN-**LFVE**
 
-<div align="center">
-Sharpness · Keith Kogane · Jason Todd
 </div>
-<img src="https://i.pinimg.com/736x/70/50/6f/70506f8cf98325b0e1f8128064f38bc9.jpg" width="100" />
-<img src="https://i.pinimg.com/736x/a1/65/65/a165659b686c5fcd43c20c5e4ed69d33.jpg" width="100" />
-<img src="https://i.pinimg.com/1200x/d9/04/69/d904697e9e294e69630823739876ee9b.jpg" width="100" />
-<div align="center">
-  My kins<3
+
+**PRONOUNS:** HE/HIM>>>SHE/HER 
+
+- - -
+
+Hokus pokus, jokers, Great Milenko! 
+
+(c) Insane Clown Posse
+<div align="right">
+<img src="https://github.com/user-attachments/assets/01c1b104-3675-4f96-b766-eb5f79828747" width="15%">
 </div>
+
 </td>
 </tr>
 </table>
-</div>
-    
-<div align="center">
-<details>
-<summary> INTERESTS </summary>
 
-Main: Minecraft smp (SSMP, HHSMP, UUSMP(lil bit), DreamSMP, DonutSMP). I also know a lot of books, games, and anime. 
+<div align="center">
+
+<img src="https://github.com/user-attachments/assets/6de7f04f-28b4-4bfa-a9b4-19d0d38e6bba" width="75%">
+
+</div>
+
+<div align="center">
+
+<img src="https://i.pinimg.com/1200x/d2/5d/85/d25d858569bf6b32f451641c282174a3.jpg" width="100%">
+
+<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=18&duration=3000&pause=1000&color=B51E36&center=true&vCenter=true&width=550&lines=Three+little+piggies,+to+make+a+piggy+pie.;'Cause+nothing+like+the+swine+when+you+hear+a+piggy+die;I+might+use+a+gun+NO!+I+might+use+an+axe+YES!;The+carnival's+in+town+come+and+get+your+piggy+snacks." />
+
+</div>
+
+---
+
+<details>
+<summary>INTERACTION</summary>
+
+DNIUF>DNI>C*H>W2I>INT. Blocking freely. I don’t take the initiative. If you’d like to chat, send the first message. Sharpness, Jason Todd, Keith Kogane kinn<3
 
 </details>
-</div>
+
+<details>
+<summary>MUSIC</summary>
+
+KMFDM, Skillet, Evanescence, Mother Mother, Night Club, Thousand Foot Krutch, Twenty One Pilots, Marina(And The Diamonds), 5 Seconds of summer, Panic! At the Disco, Insane Clown Posse, Linkin Park, Mindless Self Indulgence, Cellar Darling, Grimes, Starset, LAZZY2WICE, Сербский Контрабас, Кровосток, KSB Music. And some pop music like Britney Spears, Taylor Swift, Katy Perry, Olivia Rodrigo and etc...
+
+</details>
+
+<details>
+<summary>INTERESTS</summary>
+
+Main: Minecraft smps(Strenght smp, Heartless Horizon, Unstable Universe, Dream Smp), Games(Apex Legends, Pony Town, GI, HSR, WUWA(a lil bit), ZZZ, Twisted Wonderland, PJSK)Books(The Heaven Official Blessing, Grandmaster of Demonic Cultivation, AFTG, and some detectives)Comics(Marvel, DC, webtoon: Lumine(2017), Castle Swimmer, Lalin's Curse) Manga/Manhwa/Manhua(My profile on slash.lib -> https://v2.shlib.life/ru/user/11807071 Fav: Manhua - wo yao dang ge dan huaidan, Dont Say You Love Me, ; Manhwa - Passion, Omniescent Reader Viewpoint, iutjjip gildeuwon, juui pyeonghwa, keullaudeu, jangmiwa Syampein and many others...; Manga - A World Where Everything Definitely Becomes BL vs The Man Who Definitely Doesn't Want To Be in A BL, Fate: Stay Night and others...
+
+</details>
+
 <div align="center">
 
-<img src="https://i.pinimg.com/736x/a4/1d/5d/a41d5d3c85cd169d52e14ab0713c365e.jpg" width="40%" />
-<img src="https://i.pinimg.com/originals/a3/ef/85/a3ef85411a6084b9d1cf26b7c5293b5e.gif" width="100%" height="50%" />
+<img src="https://i.pinimg.com/1200x/66/b5/1d/66b51d261d62299e29383da00b413c75.jpg" width="100%">
 
 </div>
