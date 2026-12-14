@@ -60,7 +60,7 @@ Hokus pokus, jokers, Great Milenko!
 <details>
 <summary>INTERACTION</summary>
 
-DNIUF>DNI>C*H>W2I>INT. Blocking freely. I don’t take the initiative. If you’d like to chat, send the first message. Sharpness, Jason Todd, Keith Kogane kinn<3
+DNIUF>DNI>C*H>W2I>INT. Blocking freely. I don’t take the initiative. If you’d like to chat, send the first message. Sharpness, Jason Todd, Keith Kogane kinn<3. Diagnosted StPD, please be careful when u int w me ok
 
 </details>
 
