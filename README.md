@@ -60,7 +60,7 @@ Hokus pokus, jokers, Great Milenko!
 <details>
 <summary>INTERACTION</summary>
 
-DNIUF>DNI>C*H>W2I>INT. Blocking freely. I don’t take the initiative. If you’d like to chat, send the first message. Sharpness, Jason Todd, Keith Kogane kinn<3. Diagnosted StPD, please be careful when u int w me ok(Actually, the diagnosis was schizotypal personality disorder, but the psychiatrist said it falls under the schizophrenia spectrum without further specification, so prob it is StPD.) DNI: basic + boundary breakers, CH(unless i do), TERFS, radfems, 
+TEMPORARY UPDATE: Do NOT interact with me, unless i do that first. When its stated as c+h do NOT speak to me, unless i do that first | | | DNIUF>DNI>C*H>W2I>INT. Blocking freely. I don’t take the initiative. If you’d like to chat, send the first message. Sharpness, Jason Todd, Keith Kogane kinn<3. Diagnosted StPD, please be careful when u int w me ok(Actually, the diagnosis was schizotypal personality disorder, but the psychiatrist said it falls under the schizophrenia spectrum without further specification, so prob it is StPD.) DNI: basic + boundary breakers, CH(unless i do), TERFS, radfems. 
 
 </details>
 
