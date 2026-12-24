@@ -85,5 +85,5 @@ Main: Minecraft smps(Strenght smp, Heartless Horizon, Unstable Universe, Dream S
 </div>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=22&duration=2500&pause=900&color=C52A40&center=true&vCenter=true&width=600&lines=They+only+love+you+if+you+follow;They+only+love+you+if+you+swallow;They+only+love+you+if+you+beg+or+borrow;They+only+love+you+when+you+act+so+hollow" />
+<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=22&duration=2500&pause=900&color=C52A40&center=true&vCenter=true&width=600&lines=But+my+head+is+full+of+poison;And+my+heart+is+full+of+doubt;I got toxins in my bloodstream;You tried hard to suck them out;And+it+feels+like+medication;And+it's+good+for+me+I'm+sure;But+it+don't+matter+how+your+love+feels+anymore" />
 </div>
