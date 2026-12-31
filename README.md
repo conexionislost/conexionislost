@@ -60,7 +60,7 @@ Hokus pokus, jokers, Great Milenko!
 <details>
 <summary>INTERACTION</summary>
 
-TEMPORARY UPDATE: Please DO NOT int w me unless it stated as int. Non verbal for all unless friends, i can make an exception, but its really rare, and i can be really rude to others and say that im not sorry bout it, BUT honestly im sorry bout it. || DNIUF>DNI>C*H>W2I>INT. Blocking freely. I don’t take the initiative. If you’d like to chat, send the first message. Sharpness, Jason Todd, Keith Kogane kinn<3. Diagnosted StPD, please be careful when u int w me ok(Actually, the diagnosis was schizotypal personality disorder, but the psychiatrist said it falls under the schizophrenia spectrum without further specification, so prob it is StPD.) DNI: basic + boundary breakers, CH(unless i do), TERFS, radfems. 
+TEMPORARY UPDATE: Please DO NOT int w me unless it stated as int. Non verbal for all unless friends, i can make an exception, but its really rare, and i can be really rude to others and say that im not sorry bout it, BUT honestly im sorry bout it. || DNIUF>DNI>C*H>W2I>INT. Blocking freely. I don’t take the initiative. If you’d like to chat, send the first message. Sharpness, Jason Todd, Keith Kogane kinn<3. Diagnosted StPD, please be careful when u int w me ok(Actually, the diagnosis was schizotypal personality disorder, but the psychiatrist said it falls under the schizophrenia spectrum without further specification, so prob it is StPD.) DNI: basic + boundary breakers, CH(unless i do), TERFS, radfems, yumeshippers, ex friends(if yall try = permanent hide). Everyone who i hide will be there permanent, if u are freak or making me anxious dont ever try to tell me unhide you ok
 
 </details>
 
