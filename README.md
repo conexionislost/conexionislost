@@ -85,5 +85,5 @@ Main: Minecraft smps(Strenght smp, Heartless Horizon, Unstable Universe, Dream S
 </div>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=22&duration=2500&pause=900&color=C52A40&center=true&vCenter=true&width=600&lines=No,+I+won't+go+quietly,+admit+I+am+your+enemy;I'm+still+the+one+you+hate+to+love;Everything+I+ever+was;I+heard+it+all,+did+it+my+way;You+can't+change+me" />
+<img src="https://readme-typing-svg.demolab.com?font=Special+Elite&size=22&duration=2500&pause=900&color=C52A40&center=true&vCenter=true&width=600&lines=No,+I+won't+go+quietly,+admit+I+am+your+enemy;I'm+still+the+one+you+hate+to+love;Everything+I+ever+was;I+heard+it+all,+did+it+my+way;You+can't+change+me;I+am+what+I+am" />
 </div>
